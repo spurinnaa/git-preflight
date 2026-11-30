@@ -1,6 +1,6 @@
 # preflight
 
-[![tests](https://github.com/nxstradamuss/git-preflight/actions/workflows/test.yml/badge.svg)](https://github.com/nxstradamuss/git-preflight/actions/workflows/test.yml)
+[![tests](https://github.com/spurinnaa/git-preflight/actions/workflows/test.yml/badge.svg)](https://github.com/spurinnaa/git-preflight/actions/workflows/test.yml)
 ![python](https://img.shields.io/badge/python-3.9%2B-3776ab?logo=python&logoColor=white)
 ![deps](https://img.shields.io/badge/dependencies-none-22c55e)
 ![license](https://img.shields.io/badge/license-MIT-blue)
@@ -51,7 +51,7 @@ Two design choices matter more than the rule list:
 No package, no install step. Drop the file in and go:
 
 ```bash
-curl -O https://raw.githubusercontent.com/nxstradamuss/git-preflight/main/preflight.py
+curl -O https://raw.githubusercontent.com/spurinnaa/git-preflight/main/preflight.py
 chmod +x preflight.py
 ./preflight.py scan .
 ```
